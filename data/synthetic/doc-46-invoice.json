@@ -1,0 +1,40 @@
+{
+  "file": "doc-46-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1046",
+    "seller_name": "مجموعهٔ نمونه",
+    "buyer_name": "مجموعهٔ نمونه",
+    "issue_date_jalali": "1404/01/03",
+    "items": [
+      {
+        "description": "اشتراک دمو",
+        "quantity": 3,
+        "unit_price_toman": 5350000,
+        "line_total_toman": 16050000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 5,
+        "unit_price_toman": 7100000,
+        "line_total_toman": 35500000
+      },
+      {
+        "description": "آموزش نمونه",
+        "quantity": 4,
+        "unit_price_toman": 1200000,
+        "line_total_toman": 4800000
+      },
+      {
+        "description": "اشتراک دمو",
+        "quantity": 1,
+        "unit_price_toman": 5700000,
+        "line_total_toman": 5700000
+      }
+    ],
+    "subtotal_toman": 62050000,
+    "tax_toman": 6205000,
+    "total_toman": 68255000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "file": "doc-49-invoice.png",
+  "variant": "mixed_digits",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1049",
+    "seller_name": "شرکت نمونهٔ مصنوعی",
+    "buyer_name": "کاربر دمو",
+    "issue_date_jalali": "1404/02/11",
+    "items": [
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 3,
+        "unit_price_toman": 5450000,
+        "line_total_toman": 16350000
+      },
+      {
+        "description": "آموزش نمونه",
+        "quantity": 3,
+        "unit_price_toman": 5300000,
+        "line_total_toman": 15900000
+      }
+    ],
+    "subtotal_toman": 32250000,
+    "tax_toman": 3225000,
+    "total_toman": 35475000
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/demo.db
+data/test-demo.db
+data/uploads/
+data/test-uploads/
+.env

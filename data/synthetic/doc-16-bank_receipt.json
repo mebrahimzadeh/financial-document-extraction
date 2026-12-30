@@ -1,0 +1,16 @@
+{
+  "file": "doc-16-bank_receipt.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "bank_receipt",
+    "amount_toman": 28350000,
+    "amount_text": "بیست و هشت میلیون و سیصد و پنجاه هزار تومان",
+    "date_jalali": "1404/05/20",
+    "time": "08:21",
+    "tracking_number": "353487401640",
+    "source_account_masked": "6037-****-****-3143",
+    "destination_name": "مجموعهٔ نمونه",
+    "bank_name": "بانک نمونه",
+    "description": "پرداخت فاکتور نمونه"
+  }
+}

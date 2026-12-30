@@ -1,0 +1,34 @@
+{
+  "file": "doc-40-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1040",
+    "seller_name": "مجموعهٔ نمونه",
+    "buyer_name": "شرکت نمونهٔ مصنوعی",
+    "issue_date_jalali": "1404/03/05",
+    "items": [
+      {
+        "description": "اشتراک دمو",
+        "quantity": 2,
+        "unit_price_toman": 850000,
+        "line_total_toman": 1700000
+      },
+      {
+        "description": "خدمات نمونه",
+        "quantity": 4,
+        "unit_price_toman": 1650000,
+        "line_total_toman": 6600000
+      },
+      {
+        "description": "خدمات نمونه",
+        "quantity": 4,
+        "unit_price_toman": 6450000,
+        "line_total_toman": 25800000
+      }
+    ],
+    "subtotal_toman": 34100000,
+    "tax_toman": 3410000,
+    "total_toman": 37510000
+  }
+}

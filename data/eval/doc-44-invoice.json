@@ -1,0 +1,34 @@
+{
+  "file": "doc-44-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1044",
+    "seller_name": "بازرگانی آزمایشی",
+    "buyer_name": "فروشگاه دمو",
+    "issue_date_jalali": "1404/05/27",
+    "items": [
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 4,
+        "unit_price_toman": 1100000,
+        "line_total_toman": 4400000
+      },
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 3,
+        "unit_price_toman": 7700000,
+        "line_total_toman": 23100000
+      },
+      {
+        "description": "آموزش نمونه",
+        "quantity": 4,
+        "unit_price_toman": 1650000,
+        "line_total_toman": 6600000
+      }
+    ],
+    "subtotal_toman": 34100000,
+    "tax_toman": 3410000,
+    "total_toman": 37510000
+  }
+}

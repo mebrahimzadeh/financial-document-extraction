@@ -1,0 +1,28 @@
+{
+  "file": "doc-45-invoice.png",
+  "variant": "noisy",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1045",
+    "seller_name": "فروشگاه دمو",
+    "buyer_name": "کاربر دمو",
+    "issue_date_jalali": "1404/02/15",
+    "items": [
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 1,
+        "unit_price_toman": 950000,
+        "line_total_toman": 950000
+      },
+      {
+        "description": "آموزش نمونه",
+        "quantity": 3,
+        "unit_price_toman": 7800000,
+        "line_total_toman": 23400000
+      }
+    ],
+    "subtotal_toman": 24350000,
+    "tax_toman": 2435000,
+    "total_toman": 26785000
+  }
+}

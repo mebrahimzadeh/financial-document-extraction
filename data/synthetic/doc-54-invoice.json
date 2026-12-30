@@ -1,0 +1,40 @@
+{
+  "file": "doc-54-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1054",
+    "seller_name": "شرکت نمونهٔ مصنوعی",
+    "buyer_name": "مجموعهٔ نمونه",
+    "issue_date_jalali": "1404/12/10",
+    "items": [
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 2,
+        "unit_price_toman": 5100000,
+        "line_total_toman": 10200000
+      },
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 5,
+        "unit_price_toman": 6700000,
+        "line_total_toman": 33500000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 1,
+        "unit_price_toman": 3700000,
+        "line_total_toman": 3700000
+      },
+      {
+        "description": "اشتراک دمو",
+        "quantity": 3,
+        "unit_price_toman": 6650000,
+        "line_total_toman": 19950000
+      }
+    ],
+    "subtotal_toman": 67350000,
+    "tax_toman": 6735000,
+    "total_toman": 74085000
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "file": "doc-53-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1053",
+    "seller_name": "شرکت دادهٔ ساختگی",
+    "buyer_name": "کاربر دمو",
+    "issue_date_jalali": "1404/04/15",
+    "items": [
+      {
+        "description": "اشتراک دمو",
+        "quantity": 2,
+        "unit_price_toman": 6550000,
+        "line_total_toman": 13100000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 5,
+        "unit_price_toman": 3650000,
+        "line_total_toman": 18250000
+      }
+    ],
+    "subtotal_toman": 31350000,
+    "tax_toman": 3135000,
+    "total_toman": 34485000
+  }
+}

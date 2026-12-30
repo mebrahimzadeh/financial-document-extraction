@@ -1,0 +1,34 @@
+{
+  "file": "doc-51-invoice.png",
+  "variant": "low_quality",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1051",
+    "seller_name": "شرکت نمونهٔ مصنوعی",
+    "buyer_name": "شرکت نمونهٔ مصنوعی",
+    "issue_date_jalali": "1404/11/20",
+    "items": [
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 4,
+        "unit_price_toman": 850000,
+        "line_total_toman": 3400000
+      },
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 3,
+        "unit_price_toman": 7200000,
+        "line_total_toman": 21600000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 3,
+        "unit_price_toman": 5800000,
+        "line_total_toman": 17400000
+      }
+    ],
+    "subtotal_toman": 42400000,
+    "tax_toman": 4240000,
+    "total_toman": 46640000
+  }
+}

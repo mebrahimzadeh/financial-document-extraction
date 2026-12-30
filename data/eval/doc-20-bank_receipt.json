@@ -1,0 +1,16 @@
+{
+  "file": "doc-20-bank_receipt.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "bank_receipt",
+    "amount_toman": 68050000,
+    "amount_text": "شصت و هشت میلیون و پنجاه هزار تومان",
+    "date_jalali": "1404/04/13",
+    "time": "10:37",
+    "tracking_number": "541458685014",
+    "source_account_masked": "6037-****-****-5349",
+    "destination_name": "شرکت نمونهٔ مصنوعی",
+    "bank_name": "بانک نمونه",
+    "description": "پرداخت فاکتور نمونه"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "file": "doc-56-invoice.png",
+  "variant": "mixed_digits",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1056",
+    "seller_name": "مجموعهٔ نمونه",
+    "buyer_name": "گیرندهٔ نمونه",
+    "issue_date_jalali": "1404/02/28",
+    "items": [
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 4,
+        "unit_price_toman": 3150000,
+        "line_total_toman": 12600000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 1,
+        "unit_price_toman": 4250000,
+        "line_total_toman": 4250000
+      },
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 4,
+        "unit_price_toman": 5100000,
+        "line_total_toman": 20400000
+      },
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 4,
+        "unit_price_toman": 650000,
+        "line_total_toman": 2600000
+      }
+    ],
+    "subtotal_toman": 39850000,
+    "tax_toman": 3985000,
+    "total_toman": 43835000
+  }
+}

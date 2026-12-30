@@ -1,0 +1,23 @@
+{
+  "documents": 20,
+  "provider": "mock (simulated OCR text layer + deterministic parser)",
+  "data": "Synthetic demo data, held-out split, seed 42",
+  "field_accuracy": {
+    "amount_toman": 1.0,
+    "bank_name": 1.0,
+    "buyer_name": 1.0,
+    "date_jalali": 1.0,
+    "destination_name": 1.0,
+    "invoice_number": 1.0,
+    "issue_date_jalali": 1.0,
+    "seller_name": 1.0,
+    "total_toman": 1.0,
+    "tracking_number": 1.0
+  },
+  "review_rate": 0.4,
+  "auto_approved": 12,
+  "auto_approve_precision": 1.0,
+  "latency_ms_p50": 10.85,
+  "latency_ms_p95": 13.86,
+  "cost_usd_per_document": 0.0
+}

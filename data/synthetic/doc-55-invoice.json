@@ -1,0 +1,40 @@
+{
+  "file": "doc-55-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1055",
+    "seller_name": "فروشگاه دمو",
+    "buyer_name": "شرکت دادهٔ ساختگی",
+    "issue_date_jalali": "1404/12/08",
+    "items": [
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 5,
+        "unit_price_toman": 6450000,
+        "line_total_toman": 32250000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 4,
+        "unit_price_toman": 7050000,
+        "line_total_toman": 28200000
+      },
+      {
+        "description": "آموزش نمونه",
+        "quantity": 3,
+        "unit_price_toman": 4450000,
+        "line_total_toman": 13350000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 5,
+        "unit_price_toman": 5000000,
+        "line_total_toman": 25000000
+      }
+    ],
+    "subtotal_toman": 98800000,
+    "tax_toman": 9880000,
+    "total_toman": 108680000
+  }
+}

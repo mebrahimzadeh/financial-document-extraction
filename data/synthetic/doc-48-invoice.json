@@ -1,0 +1,34 @@
+{
+  "file": "doc-48-invoice.png",
+  "variant": "inconsistent",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1048",
+    "seller_name": "فروشگاه دمو",
+    "buyer_name": "گیرندهٔ نمونه",
+    "issue_date_jalali": "1404/11/04",
+    "items": [
+      {
+        "description": "آموزش نمونه",
+        "quantity": 3,
+        "unit_price_toman": 2500000,
+        "line_total_toman": 7500000
+      },
+      {
+        "description": "خدمات نمونه",
+        "quantity": 4,
+        "unit_price_toman": 6450000,
+        "line_total_toman": 25800000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 4,
+        "unit_price_toman": 4650000,
+        "line_total_toman": 18600000
+      }
+    ],
+    "subtotal_toman": 51900000,
+    "tax_toman": 5190000,
+    "total_toman": 59090000
+  }
+}

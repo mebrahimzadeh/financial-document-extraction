@@ -1,0 +1,28 @@
+{
+  "file": "doc-47-invoice.png",
+  "variant": "noisy",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1047",
+    "seller_name": "بازرگانی آزمایشی",
+    "buyer_name": "کاربر دمو",
+    "issue_date_jalali": "1404/09/21",
+    "items": [
+      {
+        "description": "خدمات نمونه",
+        "quantity": 5,
+        "unit_price_toman": 7700000,
+        "line_total_toman": 38500000
+      },
+      {
+        "description": "خدمات نمونه",
+        "quantity": 3,
+        "unit_price_toman": 7550000,
+        "line_total_toman": 22650000
+      }
+    ],
+    "subtotal_toman": 61150000,
+    "tax_toman": 6115000,
+    "total_toman": 67265000
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "file": "doc-24-bank_receipt.png",
+  "variant": "mixed_digits",
+  "fields": {
+    "doc_type": "bank_receipt",
+    "amount_toman": 48950000,
+    "amount_text": "چهل و هشت میلیون و نهصد و پنجاه هزار تومان",
+    "date_jalali": "1404/12/06",
+    "time": "08:15",
+    "tracking_number": "148951343320",
+    "source_account_masked": "6037-****-****-8784",
+    "destination_name": "بازرگانی آزمایشی",
+    "bank_name": "بانک آزمایشی",
+    "description": "پرداخت فاکتور نمونه"
+  }
+}

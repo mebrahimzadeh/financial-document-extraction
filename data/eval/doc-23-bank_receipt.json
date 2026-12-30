@@ -1,0 +1,16 @@
+{
+  "file": "doc-23-bank_receipt.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "bank_receipt",
+    "amount_toman": 77100000,
+    "amount_text": "هفتاد و هفت میلیون و یکصد هزار تومان",
+    "date_jalali": "1404/03/20",
+    "time": "15:28",
+    "tracking_number": "946804436995",
+    "source_account_masked": "6037-****-****-8244",
+    "destination_name": "شرکت دادهٔ ساختگی",
+    "bank_name": "بانک دمو",
+    "description": "پرداخت فاکتور نمونه"
+  }
+}

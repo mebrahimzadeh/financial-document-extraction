@@ -1,0 +1,362 @@
+[
+  {
+    "file": "doc-00-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-01-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-02-bank_receipt.png",
+    "split": "eval",
+    "variant": "inconsistent",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-03-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-04-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-05-bank_receipt.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-06-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "low_quality",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-07-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "low_quality",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-08-bank_receipt.png",
+    "split": "eval",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-09-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-10-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-11-bank_receipt.png",
+    "split": "eval",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-12-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-13-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "mixed_digits",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-14-bank_receipt.png",
+    "split": "eval",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-15-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "mixed_digits",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-16-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-17-bank_receipt.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-18-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "inconsistent",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-19-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-20-bank_receipt.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-21-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-22-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "low_quality",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-23-bank_receipt.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-24-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "mixed_digits",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-25-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-26-bank_receipt.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-27-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "mixed_digits",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-28-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-29-bank_receipt.png",
+    "split": "eval",
+    "variant": "inconsistent",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-30-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-31-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-32-bank_receipt.png",
+    "split": "eval",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-33-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-34-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "mixed_digits",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-35-bank_receipt.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-36-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-37-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "mixed_digits",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-38-bank_receipt.png",
+    "split": "eval",
+    "variant": "noisy",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-39-bank_receipt.png",
+    "split": "synthetic",
+    "variant": "inconsistent",
+    "doc_type": "bank_receipt"
+  },
+  {
+    "file": "doc-40-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-41-invoice.png",
+    "split": "eval",
+    "variant": "mixed_digits",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-42-invoice.png",
+    "split": "synthetic",
+    "variant": "low_quality",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-43-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-44-invoice.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-45-invoice.png",
+    "split": "synthetic",
+    "variant": "noisy",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-46-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-47-invoice.png",
+    "split": "eval",
+    "variant": "noisy",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-48-invoice.png",
+    "split": "synthetic",
+    "variant": "inconsistent",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-49-invoice.png",
+    "split": "synthetic",
+    "variant": "mixed_digits",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-50-invoice.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-51-invoice.png",
+    "split": "synthetic",
+    "variant": "low_quality",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-52-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-53-invoice.png",
+    "split": "eval",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-54-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-55-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-56-invoice.png",
+    "split": "eval",
+    "variant": "mixed_digits",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-57-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-58-invoice.png",
+    "split": "synthetic",
+    "variant": "clean",
+    "doc_type": "invoice"
+  },
+  {
+    "file": "doc-59-invoice.png",
+    "split": "eval",
+    "variant": "mixed_digits",
+    "doc_type": "invoice"
+  }
+]

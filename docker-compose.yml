@@ -1,0 +1,28 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: extraction
+      POSTGRES_USER: extraction
+      POSTGRES_PASSWORD: extraction-demo
+    volumes:
+      - db-data:/var/lib/postgresql/data
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://extraction:extraction-demo@db:5432/extraction
+      EXTRACTION_PROVIDER: ${EXTRACTION_PROVIDER:-mock}
+      LLM_API_BASE_URL: ${LLM_API_BASE_URL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL_NAME: ${LLM_MODEL_NAME:-}
+      AUTO_APPROVE_CONFIDENCE_THRESHOLD: "0.90"
+      MAX_UPLOAD_MB: "10"
+    volumes:
+      - uploads:/app/data/uploads
+    depends_on:
+      - db
+volumes:
+  db-data:
+  uploads:

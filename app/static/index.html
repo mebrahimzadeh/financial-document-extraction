@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>استخراج اسناد مالی — دادهٔ مصنوعی</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#ece5dd;margin:0;color:#111}
+header{background:#075e54;color:#fff;padding:14px 20px}
+.banner{background:#fff3cd;padding:10px 20px;font-size:14px}
+nav{display:flex;gap:8px;padding:12px 20px;background:#f0f0f0}
+nav button{border:1px solid #bbb;background:#fff;border-radius:16px;padding:6px 16px;cursor:pointer}
+nav button.active{background:#075e54;color:#fff}
+main{max-width:900px;margin:0 auto;padding:20px}
+.bubble{background:#dcf8c6;border-radius:10px;padding:12px 16px;margin:10px 0;max-width:75%}
+.bubble.sys{background:#fff;margin-right:auto}
+.card{background:#fff;border-radius:10px;padding:16px;margin:12px 0}
+.low{border:2px solid #f2c94c!important}
+.err{color:#b3261e;font-size:13px}
+input,select{padding:8px;border:1px solid #bbb;border-radius:6px;width:100%;box-sizing:border-box}
+label{font-size:13px;color:#555}
+button.primary{background:#075e54;color:#fff;border:0;border-radius:6px;padding:9px 22px;cursor:pointer}
+button.danger{background:#b3261e;color:#fff;border:0;border-radius:6px;padding:9px 22px;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:#fff}
+td,th{border-bottom:1px solid #e0e0e0;padding:9px;text-align:right}
+.bar{background:#075e54;height:18px;border-radius:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+img.doc{max-width:100%;border:1px solid #ccc;border-radius:8px}
+</style></head><body>
+<header><strong>شبیه‌ساز واتس‌اپ — استخراج اسناد مالی</strong></header>
+<div class="banner">شبیه‌ساز دمو — دادهٔ مصنوعی (Synthetic demo data)، بدون اتصال واقعی به واتس‌اپ</div>
+<nav>
+<button data-tab="chat" class="active">چت</button>
+<button data-tab="review">صف بازبینی</button>
+<button data-tab="reports">گزارش‌ها</button>
+</nav>
+<main>
+<section id="tab-chat">
+<div id="messages"></div>
+<div class="card">
+<label>ارسال سند نمونهٔ مصنوعی</label>
+<select id="sample"></select>
+<p><button class="primary" onclick="sendSample()">ارسال در چت</button>
+<input type="file" id="upload" accept=".png,.jpg,.jpeg,.pdf" style="width:auto">
+<button onclick="sendUpload()">آپلود فایل</button></p>
+</div>
+</section>
+<section id="tab-review" hidden><div id="queue"></div><div id="detail"></div></section>
+<section id="tab-reports" hidden>
+<div class="card"><h3>گزارش دقت (مجموعهٔ ارزیابی مصنوعی)</h3><div id="report"></div>
+<p><a href="/api/exports/approved.xlsx">دانلود Excel اسناد تأییدشده</a></p></div>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));
+ b.classList.add('active');
+ ['chat','review','reports'].forEach(t=>$('#tab-'+t).hidden=t!==b.dataset.tab);
+ if(b.dataset.tab==='review')loadQueue();
+ if(b.dataset.tab==='reports')loadReport();
+});
+fetch('/api/samples').then(r=>r.json()).then(d=>{
+ $('#sample').innerHTML=d.samples.map(s=>`<option>${s}</option>`).join('');});
+function bubble(html,sys){const d=document.createElement('div');
+ d.className='bubble'+(sys?' sys':'');d.innerHTML=html;$('#messages').appendChild(d);}
+function summary(r){const f=r.extraction.fields;
+ const amount=f.amount_toman||f.total_toman;
+ const status=r.status==='auto_approved'?'✅ تأیید خودکار':'🕵️ ارسال شد برای بازبینی انسانی';
+ return `سند دریافت شد (${r.doc_type})<br>مبلغ: ${amount?amount.toLocaleString('fa-IR')+' تومان':'—'}<br>`+
+ `تاریخ: ${f.date_jalali||f.issue_date_jalali||'—'}<br>`+
+ `شماره پیگیری/فاکتور: ${f.tracking_number||f.invoice_number||'—'}<br>`+
+ `اطمینان کلی: ${Math.round(r.extraction.overall_confidence*100)}٪<br><strong>${status}</strong>`+
+ (r.extraction.validation_errors.length?`<div class="err">${r.extraction.validation_errors.join(', ')}</div>`:'');}
+async function sendSample(){bubble('📎 '+$('#sample').value);
+ const r=await fetch('/api/samples/'+$('#sample').value,{method:'POST'}).then(x=>x.json());
+ bubble(summary(r),true);}
+async function sendUpload(){const file=$('#upload').files[0];if(!file)return;
+ bubble('📎 '+file.name);const fd=new FormData();fd.append('file',file);
+ const r=await fetch('/api/documents',{method:'POST',body:fd}).then(x=>x.json());
+ bubble(r.detail?('خطا: '+r.detail):summary(r),true);}
+async function loadQueue(){const d=await fetch('/api/review/queue').then(r=>r.json());
+ $('#queue').innerHTML=d.queue.length?'<table><tr><th>نوع سند</th><th>دلیل</th><th>اطمینان</th><th></th></tr>'+
+ d.queue.map(q=>`<tr><td>${q.doc_type}</td><td>${q.reason}</td>
+ <td>${Math.round(q.extraction.overall_confidence*100)}٪</td>
+ <td><button onclick="openTask('${q.task_id}','${q.document_id}')">بازبینی</button></td></tr>`).join('')+'</table>'
+ :'<div class="card">صف بازبینی خالی است.</div>';}
+let currentTask=null;
+async function openTask(taskId,docId){currentTask=taskId;
+ const d=await fetch('/api/documents/'+docId).then(r=>r.json());
+ const f=d.extraction.fields,conf=d.extraction.field_confidence;
+ const fields=Object.keys(f).filter(k=>k!=='doc_type'&&k!=='items').map(k=>
+ `<p><label>${k} (اطمینان ${Math.round((conf[k]||0)*100)}٪)</label>
+ <input id="f-${k}" value="${f[k]??''}" class="${(conf[k]||0)<0.85?'low':''}"></p>`).join('');
+ $('#detail').innerHTML=`<div class="card grid"><div><img class="doc" src="${d.file_url}"></div>
+ <div>${fields}<div class="err">${d.extraction.validation_errors.join(', ')}</div>
+ <p><button class="primary" onclick="approve()">تأیید با اصلاحات</button>
+ <button class="danger" onclick="rejectDoc()">رد</button></p>
+ <h4>ردپای ممیزی</h4><pre style="white-space:pre-wrap;font-size:12px">${
+ JSON.stringify(d.audit_trail,null,1)}</pre></div></div>`;}
+async function approve(){const corrected={};
+ document.querySelectorAll('[id^="f-"]').forEach(i=>{
+  const k=i.id.slice(2);corrected[k]=isNaN(i.value)||i.value==='' ? i.value : Number(i.value);});
+ await fetch(`/api/review/${currentTask}/approve`,{method:'POST',
+  headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({corrected_fields:corrected,reviewer_label:'بازبین نمونه'})});
+ $('#detail').innerHTML='<div class="card">تأیید شد و در ردپای ممیزی ثبت شد.</div>';loadQueue();}
+async function rejectDoc(){await fetch(`/api/review/${currentTask}/reject`,{method:'POST',
+ headers:{'Content-Type':'application/json'},
+ body:JSON.stringify({reason:'رد توسط بازبین',reviewer_label:'بازبین نمونه'})});
+ $('#detail').innerHTML='<div class="card">رد شد.</div>';loadQueue();}
+async function loadReport(){const r=await fetch('/api/reports/accuracy').then(x=>x.json());
+ if(r.detail){$('#report').innerHTML='گزارش هنوز تولید نشده: scripts/run_eval.py';return;}
+ $('#report').innerHTML=Object.entries(r.field_accuracy).map(([k,v])=>
+ `<p>${k}: ${Math.round(v*100)}٪</p><div class="bar" style="width:${v*100}%"></div>`).join('')+
+ `<p>نرخ بازبینی: ${Math.round(r.review_rate*100)}٪ · دقت تأیید خودکار: ${r.auto_approve_precision}`+
+ ` · تأخیر p95: ${r.latency_ms_p95}ms · هزینه هر سند: $${r.cost_usd_per_document} (mock)</p>`;}
+</script></body></html>

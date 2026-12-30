@@ -1,0 +1,40 @@
+{
+  "file": "doc-41-invoice.png",
+  "variant": "mixed_digits",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1041",
+    "seller_name": "شرکت دادهٔ ساختگی",
+    "buyer_name": "کاربر دمو",
+    "issue_date_jalali": "1404/05/28",
+    "items": [
+      {
+        "description": "کالای آزمایشی",
+        "quantity": 3,
+        "unit_price_toman": 1250000,
+        "line_total_toman": 3750000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 1,
+        "unit_price_toman": 7300000,
+        "line_total_toman": 7300000
+      },
+      {
+        "description": "آموزش نمونه",
+        "quantity": 5,
+        "unit_price_toman": 7800000,
+        "line_total_toman": 39000000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 2,
+        "unit_price_toman": 6850000,
+        "line_total_toman": 13700000
+      }
+    ],
+    "subtotal_toman": 63750000,
+    "tax_toman": 6375000,
+    "total_toman": 70125000
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "file": "doc-58-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1058",
+    "seller_name": "شرکت نمونهٔ مصنوعی",
+    "buyer_name": "شرکت دادهٔ ساختگی",
+    "issue_date_jalali": "1404/11/22",
+    "items": [
+      {
+        "description": "آموزش نمونه",
+        "quantity": 1,
+        "unit_price_toman": 4400000,
+        "line_total_toman": 4400000
+      },
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 4,
+        "unit_price_toman": 4250000,
+        "line_total_toman": 17000000
+      },
+      {
+        "description": "آموزش نمونه",
+        "quantity": 5,
+        "unit_price_toman": 650000,
+        "line_total_toman": 3250000
+      }
+    ],
+    "subtotal_toman": 24650000,
+    "tax_toman": 2465000,
+    "total_toman": 27115000
+  }
+}

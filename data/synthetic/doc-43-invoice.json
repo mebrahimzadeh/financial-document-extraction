@@ -1,0 +1,28 @@
+{
+  "file": "doc-43-invoice.png",
+  "variant": "clean",
+  "fields": {
+    "doc_type": "invoice",
+    "invoice_number": "INV-1043",
+    "seller_name": "شرکت نمونهٔ مصنوعی",
+    "buyer_name": "شرکت دادهٔ ساختگی",
+    "issue_date_jalali": "1404/05/23",
+    "items": [
+      {
+        "description": "پشتیبانی ساختگی",
+        "quantity": 1,
+        "unit_price_toman": 5400000,
+        "line_total_toman": 5400000
+      },
+      {
+        "description": "اشتراک دمو",
+        "quantity": 5,
+        "unit_price_toman": 6200000,
+        "line_total_toman": 31000000
+      }
+    ],
+    "subtotal_toman": 36400000,
+    "tax_toman": 3640000,
+    "total_toman": 40040000
+  }
+}
